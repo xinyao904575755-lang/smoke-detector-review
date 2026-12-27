@@ -14,7 +14,7 @@ A kitchen smoke detector's one-line restaurant review of a burnt dinner:
 python3 main.py
 ```
 
-Writes the review to `/output/entry.txt` (129 characters, one line).
+Writes the review to `/output/entry.txt` (127 characters, one line).
 
 ---
 
